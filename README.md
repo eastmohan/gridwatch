@@ -1,5 +1,6 @@
 # GridWatch 
 
+**This version is NOT up to date. For the latest version with all contributions, view: https://github.com/EshanGillani/GridWatch** </br></br>
 A real-time power outage monitoring dashboard for Dominion Energy's service territory in Virginia. GridWatch scrapes live outage data, stores it as JSON, and visualizes it on an interactive map with heatmap support and auto-refresh.
 
 ---
